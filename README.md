@@ -2,6 +2,10 @@
 
 Press one shortcut in any app, type a task, press Enter. The task becomes a note on a Kanban board in your Obsidian vault, or the first message of a new Claude session.
 
+<img src="docs/new-task.png" width="600" alt="The New task window with a title, notes, priority, due date and project, and the buttons Send to Claude and Create">
+
+![The board in Obsidian with the columns To do, In progress, Waiting and Done](docs/board.png)
+
 | Keys in the "New task" window | What happens |
 |---|---|
 | Enter | Adds the task to the board, in "To do" |
