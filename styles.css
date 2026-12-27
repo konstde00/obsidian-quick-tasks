@@ -1,0 +1,13 @@
+/* Compact board cards: titles wrap to two lines, details take one line without a label.
+   Applies to every Kanban view in the vault. */
+.bases-kanban-card-property.mod-title .bases-kanban-card-line {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  height: 2.6em;
+  line-height: 1.3;
+  white-space: normal;
+}
+.bases-kanban-card-property:not(.mod-title) .bases-kanban-card-label {
+  display: none;
+}

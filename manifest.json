@@ -1,0 +1,10 @@
+{
+  "id": "konstde00-quick-tasks",
+  "name": "Quick Tasks",
+  "version": "1.0.0",
+  "minAppVersion": "1.14.0",
+  "description": "Capture a task from any app with one shortcut. Tasks are notes on a Kanban board, or go straight to a new Claude session.",
+  "author": "konstde00",
+  "authorUrl": "https://github.com/konstde00",
+  "isDesktopOnly": true
+}
